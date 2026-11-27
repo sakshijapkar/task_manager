@@ -1,0 +1,17 @@
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Backend
+backend/target/
+backend/bin/
+
+# IDE files
+.idea/
+.vscode/
+.classpath
+.project
+.settings/
+
+# Database credentials
+backend/src/main/resources/application.properties
